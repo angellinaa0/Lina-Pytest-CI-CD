@@ -1,1 +1,4 @@
-
+fastapi
+PyJWT
+pytest
+httpx
